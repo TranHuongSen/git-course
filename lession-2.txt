@@ -1,0 +1,5 @@
+Giải thích các lệnh:
+- git init: khởi tạo thư mục được quản lý bởi git 
+- git add <file.name>: đưa file.name ở working directory vào staging 
+- git add .: đưa toàn bộ file ở working directory vào staging
+- git commit -m "message": tạo commit mới với nội dung message
