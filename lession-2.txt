@@ -3,3 +3,9 @@ Giải thích các lệnh:
 - git add <file.name>: đưa file.name ở working directory vào staging 
 - git add .: đưa toàn bộ file ở working directory vào staging
 - git commit -m "message": tạo commit mới với nội dung message
+
+
+Kết quả sau khi thao tác các file:
+- working directory: file2, file 3
+- staging: emplty
+- repository: file1
